@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Config with API key
+config.json
+
+# Virtual environments
+venv/
+.env/
+
+# Output folders
+metadata_output/
